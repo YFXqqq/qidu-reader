@@ -1,0 +1,28 @@
+node_modules/
+dist/
+coverage/
+test-results/
+playwright-report/
+*.log
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+.DS_Store
+Desktop.ini
+
+# Android local configuration and build output
+android/local.properties
+android/signing.properties
+android/keystore/
+android/.gradle/
+android/.kotlin/
+android/**/build/
+*.jks
+*.keystore
+*.p12
+
+# Generated Android release artifacts
+/release/
+release/*.aab
+release/SHA256SUMS.txt
